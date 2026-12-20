@@ -1,0 +1,7 @@
+SmogCast serial baseline
+  grid 64 x 64 (CSV input), dx = 1875.000 m, dt = 300.0000 s, 12 steps/h, 576 steps total, members = 1
+  cell updates per member = 2.359e+06, K = 50.0, lambda = 2.00e-05
+RESULT grid=64x64 members=1 steps=576 updates=2.359296e+06 input_s=0.043980 ghost_s=0.000138 stencil_s=0.005144 reduce_s=0.000543 compute_s=0.005826 output_s=0.001812 total_s=0.052225 checksum=212c10b1d2439cdc sum=450242.6186
+  compute time 0.006 s (stencil 0.005, ghost 0.000, reductions 0.001); input 0.044 s; output 0.002 s
+  final-hour exposure 117.6798, max 155.051, cells>150: 878, cells>250: 0
+  results written to sample_output/

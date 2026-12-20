@@ -1,0 +1,43 @@
+=== 1. Built-in self-tests (./serial --selftest) ===
+SmogCast serial self-tests
+  [PASS] T1 uniform field is preserved  (max |C-50| = 0.00e+00 after 500 steps)
+  [PASS] T2 pure decay matches (1-lambda*dt)^n  (numeric 37.4026620105, exact 37.4026620105)
+  [PASS] T3 mass conservation of advection+diffusion  (relative mass change 1.04e-09 (puff still inside domain))
+  [PASS] T4 in-place update is NOT equivalent (hazard demonstrated)  (max difference after ONE step = 7.267 ug/m3)
+  [PASS] T5 dt limit: stable at 0.9, unstable at 1.8  (safety 0.9: max 96.9 min 13.12 | safety 1.8: max |C| 1.76e+283)
+ALL SELF-TESTS PASSED (0 failures)
+
+=== 2. Work table reproduction (./serial --plan_table --umax 3 --vmax 3)  [CCP brief: |u|,|v| <= 3 m/s] ===
+domain 120 km, K = 50, |u|max = 3.0, |v|max = 3.0, safety = 0.90
+  dx (m)      N       dt (s)    steps/h    steps/48h updates/member   field (MB)
+    1000    120     144.0000         25         1200      1.728e+07         0.12
+     250    480      33.0275        109         5232      1.205e+09         1.84
+     100   1200      11.2500        320        15360      2.212e+10        11.52
+      50   2400       4.5000        800        38400      2.212e+11        46.08
+
+=== 3. Serial vs independent NumPy reference, 64x64 (instructor dataset, seed 42) ===
+final field   : max abs err 1.000e-10, max rel err 1.859e-12  -> PASS
+hourly_summary.csv          pop_weighted_exposure  max abs err 0.000e+00 -> PASS
+hourly_summary.csv          mean_pm25              max abs err 0.000e+00 -> PASS
+hourly_summary.csv          max_pm25               max abs err 0.000e+00 -> PASS
+hourly_district_stats.csv   mean_pm25              max abs err 0.000e+00 -> PASS
+hourly_district_stats.csv   max_pm25               max abs err 0.000e+00 -> PASS
+threshold count cells_gt_150: 0 hour(s) differ
+threshold count cells_gt_250: 0 hour(s) differ
+OVERALL: PASS
+
+=== 4. Serial vs independent NumPy reference, 256x256 (instructor generator, seed 42) ===
+final field   : max abs err 1.000e-10, max rel err 1.588e-12  -> PASS
+hourly_summary.csv          pop_weighted_exposure  max abs err 0.000e+00 -> PASS
+hourly_summary.csv          mean_pm25              max abs err 0.000e+00 -> PASS
+hourly_summary.csv          max_pm25               max abs err 0.000e+00 -> PASS
+hourly_district_stats.csv   mean_pm25              max abs err 0.000e+00 -> PASS
+hourly_district_stats.csv   max_pm25               max abs err 0.000e+00 -> PASS
+threshold count cells_gt_150: 0 hour(s) differ
+threshold count cells_gt_250: 0 hour(s) differ
+OVERALL: PASS
+
+=== 5. Determinism: three runs, identical checksum ===
+212c10b1d2439cdc
+212c10b1d2439cdc
+212c10b1d2439cdc

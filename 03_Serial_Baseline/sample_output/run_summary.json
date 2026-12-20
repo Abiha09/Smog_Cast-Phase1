@@ -1,0 +1,20 @@
+{
+  "grid": [64, 64],
+  "hours": 48,
+  "members": 1,
+  "dx_m": 1875.000000,
+  "dt_s": 300.000000000,
+  "steps_per_hour": 12,
+  "total_steps": 576,
+  "K": 50,
+  "lambda": 2e-05,
+  "source": "csv",
+  "final_field_sum": 450242.618621,
+  "final_field_fnv1a64": "212c10b1d2439cdc",
+  "time_input_s": 0.043980,
+  "time_ghost_s": 0.000138,
+  "time_stencil_s": 0.005144,
+  "time_reduce_s": 0.000543,
+  "time_compute_s": 0.005826,
+  "time_output_s": 0.001812
+}

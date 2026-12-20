@@ -1,0 +1,10 @@
+case,exposure_h48,max_h48,cells_gt_150_h48,cells_gt_250_h48,peak_max_any_hour
+"baseline (lambda=2e-5, bg=60, burn=120, face W)",117.68,155.1,878,0,177.8
+lambda = 1e-5 (slower decay),138.98,168.3,1843,0,179.5
+lambda = 4e-5 (faster decay),86.47,153.4,65,0,175.7
+inflow background 30,96.84,127.5,0,0,148.2
+inflow background 90,138.52,184.7,1705,0,207.4
+no crop-burning pulse (burn_amp 0),54.38,59.7,0,0,133.8
+weaker pulse (burn_amp 60),86.03,107.3,0,0,133.8
+stronger pulse (burn_amp 180),149.33,202.8,1988,0,236.8
+burning band on the east face (wind never enters there),54.38,59.7,0,0,133.8

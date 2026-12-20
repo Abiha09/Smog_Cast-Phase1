@@ -1,0 +1,21 @@
+# SmogCast serial baseline - configuration (use:  ./serial --config config.txt --data data/SmogCast_Dataset)
+# Values marked [given] come from the CCP brief; values marked [ASSUMPTION Ax] are the team's
+# stated assumptions (see 01_Problem_Analysis.pdf, section 7).  Command-line options override this file
+# when they appear AFTER --config.
+
+hours          = 48        # [given] forecast length
+domain_km      = 120       # [given] square region 120 km x 120 km  ->  dx = 120000 m / N   [A2]
+K              = 50        # [given] diffusivity, m^2/s
+lambda         = 2.0e-5    # [ASSUMPTION A6] decay rate, 1/s  (e-folding time about 13.9 h)
+safety         = 0.9       # [given] stability factor in the dt limit
+umax           = 3.4       # [ASSUMPTION A3] max |u| of the dataset (generator: 2.5+0.5+0.2+0.2)
+vmax           = 1.8       # [ASSUMPTION A3] max |v| of the dataset (generator: 1.0+0.4+0.2+0.2)
+thr1           = 150       # [given] advisory threshold 1, ug/m3
+thr2           = 250       # [given] advisory threshold 2, ug/m3
+inflow_bg      = 60        # [ASSUMPTION A7] background concentration entering through inflow faces
+burn_amp       = 120       # [ASSUMPTION A7] crop-burning pulse amplitude on the burning face
+burn_peak_hour = 20        # [ASSUMPTION A7] hour of day of the pulse maximum
+burn_face      = W         # [ASSUMPTION A7] face carrying the burning band (see A7 for why W, not E)
+members        = 1         # ensemble size (the Phase 1 baseline is one deterministic run)
+pert           = 0.10      # [ASSUMPTION A9] +-10 % wind-speed / emission perturbation per member
+seed           = 42        # seed of the built-in generator and of the ensemble perturbations

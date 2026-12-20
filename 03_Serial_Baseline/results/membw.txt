@@ -1,0 +1,5 @@
+TRIAD working_set_MB=0.20 GBps=59.395
+TRIAD working_set_MB=2.40 GBps=37.159
+TRIAD working_set_MB=10.49 GBps=22.351
+TRIAD working_set_MB=42.00 GBps=21.278
+TRIAD working_set_MB=192.00 GBps=11.721

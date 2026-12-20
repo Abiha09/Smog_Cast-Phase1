@@ -1,0 +1,14 @@
+platform: Linux-6.18.44-fc-v2836-x86_64-with-glibc2.39
+machine: x86_64
+python: 3.12.3
+logical CPUs: 1
+cpu: Intel(R) Xeon(R) Processor @ 2.30GHz
+RAM: 3.9 GiB
+Thread(s) per core:                      1
+Core(s) per socket:                      1
+L1d cache:                               48 KiB (1 instance)
+L2 cache:                                2 MiB (1 instance)
+L3 cache:                                504 MiB (1 instance)
+compiler: g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+compile command: g++ -O2 -std=c++17 -ffp-contract=off serial.cpp -o serial
+GPU: not used in Phase 1 (serial program)

@@ -1,0 +1,50 @@
+== S  64x64 CSV (15 runs)
+   run 1: compute 0.005801 s, total 0.052335 s
+   run 2: compute 0.005923 s, total 0.049986 s
+   run 3: compute 0.005781 s, total 0.050011 s
+   run 4: compute 0.005961 s, total 0.049597 s
+   run 5: compute 0.006408 s, total 0.050760 s
+   run 6: compute 0.005882 s, total 0.049330 s
+   run 7: compute 0.005878 s, total 0.049480 s
+   run 8: compute 0.006704 s, total 0.052140 s
+   run 9: compute 0.007145 s, total 0.051812 s
+   run 10: compute 0.006562 s, total 0.051793 s
+   run 11: compute 0.006038 s, total 0.051612 s
+   run 12: compute 0.005938 s, total 0.052475 s
+   run 13: compute 0.007072 s, total 0.052947 s
+   run 14: compute 0.005881 s, total 0.051262 s
+   run 15: compute 0.005795 s, total 0.049960 s
+== M  256x256 CSV (5 runs)
+   run 1: compute 0.411051 s, total 1.129175 s
+   run 2: compute 0.437439 s, total 1.182140 s
+   run 3: compute 0.391019 s, total 1.126134 s
+   run 4: compute 0.369333 s, total 1.067664 s
+   run 5: compute 0.401158 s, total 1.116807 s
+== L  512x512 built-in gen (5 runs)
+   run 1: compute 3.267578 s, total 3.294642 s
+   run 2: compute 3.932234 s, total 3.956608 s
+   run 3: compute 5.323010 s, total 5.358417 s
+   run 4: compute 3.973565 s, total 4.006129 s
+   run 5: compute 4.091114 s, total 4.123450 s
+== XL 1024x1024 built-in gen (3 runs)
+   run 1: compute 30.200175 s, total 30.296230 s
+   run 2: compute 31.461959 s, total 31.562237 s
+   run 3: compute 29.280986 s, total 29.373214 s
+== S  64x64, 4 members (5 runs)
+   run 1: compute 0.023033 s, total 0.070891 s
+   run 2: compute 0.023014 s, total 0.068126 s
+   run 3: compute 0.022883 s, total 0.067587 s
+   run 4: compute 0.023510 s, total 0.067298 s
+   run 5: compute 0.022560 s, total 0.069548 s
+== S  64x64, 16 members (5 runs)
+   run 1: compute 0.091393 s, total 0.140499 s
+   run 2: compute 0.090838 s, total 0.138367 s
+   run 3: compute 0.088666 s, total 0.136113 s
+   run 4: compute 0.094044 s, total 0.142826 s
+   run 5: compute 0.096554 s, total 0.145789 s
+== M  256x256, 16 members (3 runs)
+   run 1: compute 8.956165 s, total 9.925202 s
+   run 2: compute 7.273831 s, total 8.095104 s
+   run 3: compute 8.348558 s, total 9.435352 s
+
+written: results/benchmark_results.csv, benchmark_summary.csv, hardware.txt

@@ -2,18 +2,14 @@
   "group_name": "",
   "leader": "",
   "members": [
-    {
-      "name": "Abiha Waseem",
-      "roll": "F2023266587",
-      "role": "Problem analysis (doc 01), performance report (doc 04), sensitivity study"
-    },
-    {
-      "name": "Nimra Tahir",
-      "roll": "F2023266576",
-      "role": "Decomposition design (doc 02), serial program and verification"
-    }
+    {"name": "Abiha Waseem", "roll": "F2023266587", "role": ""},
+    {"name": "Nimra Tahir", "roll": "F2023266576", "role": ""}
   ],
-  "instructor": "",
-  "repo": "",
-  "date": "21 December 2026"
+  "instructor": "Sir Awais Nasir",
+  "repo": "https://github.com/Abiha09/Smog_Cast-Phase1",
+  "date": "20 December 2026",
+  "log": [
+    {"week": "Final", "member": "Abiha Waseem", "what": "Created the GitHub repository and committed the complete Phase 1 package (documents, serial program, data, results, tools).", "evidence": "commit 99ce13a, 'Phase 1 submission'", "date": "20 Dec 2026"},
+    {"week": "Final", "member": "Abiha Waseem", "what": "Built and ran the serial program on Google Colab: self-tests T1-T5 passed, 64x64 run compared with the reference output: OVERALL PASS.", "evidence": "Colab run of run_sample.sh", "date": "20 Dec 2026"}
+  ]
 }
